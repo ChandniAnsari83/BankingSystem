@@ -1,6 +1,13 @@
 public class Transaction {
-        private String type;
-        private double amount;
+        private final String type;
+        private final double amount;
+
+        public String getType(){
+            return type;
+        }
+        public double getAmount(){
+            return amount;
+        }
 
         Transaction(String type, double amount){
             this.type = type;

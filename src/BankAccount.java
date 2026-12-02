@@ -8,11 +8,17 @@ public class BankAccount {
         private final ArrayList<Transaction> transactions = new ArrayList<>();
 
         //constructor
-        BankAccount(String name, String accNumber, double balance){
+        public BankAccount(String name, String accNumber, double balance){
             this.name = name;
             this.accNumber = accNumber;
             this.balance = balance;
+            this.balance = FileManager.loadBalance();
         }
+    public BankAccount(String name, String accNumber) {
+        this.name = name;
+        this.accNumber = accNumber;
+        this.balance = FileManager.loadBalance();
+    }
 
         //getter and setter
         public String getName(){
@@ -22,6 +28,7 @@ public class BankAccount {
         //deposit amount
         public void deposit(double amount){
             balance = balance + amount;
+            FileManager.saveBalance(balance);
             //keeping history
             Transaction transaction = new Transaction("Deposit", amount);
             transactions.add(transaction);
@@ -32,6 +39,7 @@ public class BankAccount {
                 System.out.println("Insufficient balance!");
             } else {
                 balance = balance - amount;
+                FileManager.saveBalance(balance);
                 Transaction transaction = new Transaction("Withdraw", amount);
                 transactions.add(transaction);
             }

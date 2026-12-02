@@ -1,8 +1,12 @@
+import java.io.File;
 import java.util.Scanner;
+//solve some questions on leetcode please and continuw your lectures.
 
 public class Main {
     static void main() {
         BankAccount acc1 = new BankAccount("Chandni Ansari", "2107", 60000);
+        File file = new File("account.txt");
+        System.out.println(file.getAbsolutePath());
 
         Scanner sc = new Scanner(System.in);
         while (true) {
@@ -33,7 +37,7 @@ public class Main {
                     System.out.println("Withdraw successfully!");
                     break;
                 case 4:
-                    System.out.println("Transaction History selected");
+                    System.out.println("========== Transaction History ==========");
                     acc1.displayTransactions();
                     break;
                 case 5:
@@ -45,4 +49,12 @@ public class Main {
         }
     }
 }
+
+//Permanent data
+//fix transaction history with date and time
+//add password
+//add input validation
+//add transfer money
+//improve UI
+
 
