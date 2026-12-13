@@ -26,10 +26,10 @@ public class FileManager {
     }
 
     public static void saveTransaction(Transaction transaction){
-        try{
-            FileWriter writer = new FileWriter("transactions.txt", true);
-
-        }
+//        try{
+//            FileWriter writer = new FileWriter("transactions.txt", true);
+//
+//        }
 
     }
 }

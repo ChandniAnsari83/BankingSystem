@@ -1,6 +1,5 @@
 import java.io.File;
 import java.util.Scanner;
-//solve some questions on leetcode please and continuw your lectures.
 
 public class Main {
     static void main() {

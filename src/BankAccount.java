@@ -57,9 +57,6 @@ public class BankAccount {
                 Transaction transaction = transactions.get(i);
                 transaction.displayTransaction();
             }
-//        for (Transaction transaction : transactions) {
-//            transaction.displayTransaction();
-//        }
         }
     }
 
